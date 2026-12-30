@@ -1,0 +1,1 @@
+{"endpoints": [{"path": "/weather", "price_usd": 0.01}, {"path": "/quote", "price_usd": 0.05}, {"path": "/unused", "price_usd": 0.01}]}

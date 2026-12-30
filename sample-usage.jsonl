@@ -1,0 +1,3 @@
+{"path": "/weather", "settled": true, "amount_usd": 0.01}
+{"path": "/quote", "settled": false}
+{"path": "/quote", "settled": false, "prober": true}
